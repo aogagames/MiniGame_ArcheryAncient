@@ -1,18 +1,34 @@
-# VibeLab: build artifacts and machine-local files (do not commit)
-/local.properties
-/build/
+# Gradle 构建目录（锚定写法，避免忽略 module 的 src 下同名目录）
 /.gradle/
-/.cxx/
+/build/
 /launcher/build/
-/launcher/.gradle/
-/launcher/.cxx/
 /unityLibrary/build/
-/unityLibrary/.gradle/
-/unityLibrary/.cxx/
-/unityLibrary/symbols/
-/unityLibrary/xrmanifest.androidlib/build/
-/unityLibrary/xrmanifest.androidlib/.gradle/
-/unityLibrary/xrmanifest.androidlib/.cxx/
 /shared/build/
-/*_BurstDebugInformation_DoNotShip/
+/unityLibrary/xrmanifest.androidlib/build/
+.cxx/
+/launcher/.cxx/
+/unityLibrary/.cxx/
+/unityLibrary/xrmanifest.androidlib/.cxx/
+
+# 本机配置（SDK 路径，不提交）
+local.properties
+
+# IDE
+.idea/
+*.iml
+.vscode/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# 构建产物
 *.apk
+*.aab
+*.ap_
+
+# 调试/引擎符号
+symbols/
+/unityLibrary/symbols/
+*_BurstDebugInformation_DoNotShip/
