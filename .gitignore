@@ -32,3 +32,8 @@ Thumbs.db
 symbols/
 /unityLibrary/symbols/
 *_BurstDebugInformation_DoNotShip/
+/launcher/.gradle/
+/unityLibrary/.gradle/
+/unityLibrary/xrmanifest.androidlib/.gradle/
+/shared/.gradle/
+/local.properties
